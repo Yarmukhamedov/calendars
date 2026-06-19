@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI//Uzbekistan All Holidays Full//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uzbekistan Holidays (All)
+X-WR-TIMEZONE:Asia/Tashkent
+
+BEGIN:VEVENT
+UID:uz-full-newyear@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260101
+SUMMARY:New Year's Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official public holiday. Non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-defenders@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260114
+SUMMARY:Defender of the Homeland Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official holiday. Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-womens@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260308
+SUMMARY:International Women's Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official public holiday. Non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-navruz@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260321
+SUMMARY:Navruz (Spring Festival)
+RRULE:FREQ=YEARLY
+DESCRIPTION:National spring equinox festival. Official non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-memorial@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260509
+SUMMARY:Day of Remembrance and Honor
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official public holiday. Non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-media@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260627
+SUMMARY:Press and Media Workers Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Professional holiday. Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-youth@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260630
+SUMMARY:Youth Day of Uzbekistan
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official commemorative day. Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-emblem@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260702
+SUMMARY:State Emblem Day of Uzbekistan
+RRULE:FREQ=YEARLY
+DESCRIPTION:Day of adoption of the State Emblem of the Republic of Uzbekistan. Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-repressions@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:Day of Remembrance for Victims of Repression
+RRULE:FREQ=YEARLY
+DESCRIPTION:Commemorative day. Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-independence@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260901
+SUMMARY:Independence Day of Uzbekistan
+RRULE:FREQ=YEARLY
+DESCRIPTION:Main national holiday. Official non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-teachers@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:Teachers and Mentors Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official public holiday. Non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-language@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261021
+SUMMARY:Uzbek Language Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Celebration of the Uzbek language (Day of adoption of the Law on the State Language). Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-police@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261025
+SUMMARY:Internal Affairs Officers Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Professional holiday (Police Day). Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-flag@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261118
+SUMMARY:State Flag Day of Uzbekistan
+RRULE:FREQ=YEARLY
+DESCRIPTION:Day of adoption of the State Flag of the Republic of Uzbekistan. Working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-constitution@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:Constitution Day
+RRULE:FREQ=YEARLY
+DESCRIPTION:Official public holiday. Non-working day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-anthem@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:State Anthem Day of Uzbekistan
+RRULE:FREQ=YEARLY
+DESCRIPTION:Day of adoption of the State Anthem of the Republic of Uzbekistan. Working day.
+END:VEVENT
+
+END:VCALENDAR
