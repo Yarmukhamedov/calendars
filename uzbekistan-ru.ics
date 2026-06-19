@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI//Uzbekistan All Holidays Full//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Все праздники Узбекистана
+X-WR-TIMEZONE:Asia/Tashkent
+
+BEGIN:VEVENT
+UID:uz-full-newyear@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260101
+SUMMARY:Новый год
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный праздничный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-defenders@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260114
+SUMMARY:День защитников Родины
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный праздник. Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-womens@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260308
+SUMMARY:Международный женский день
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный праздничный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-navruz@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260321
+SUMMARY:Навруз
+RRULE:FREQ=YEARLY
+DESCRIPTION:Национальный праздник весеннего равноденствия. Официальный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-memorial@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260509
+SUMMARY:День памяти и почестей
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный праздничный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-media@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260627
+SUMMARY:День работников печати и СМИ
+RRULE:FREQ=YEARLY
+DESCRIPTION:Профессиональный праздник. Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-youth@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260630
+SUMMARY:День молодёжи Узбекистана
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный памятный день. Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-emblem@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260702
+SUMMARY:День Государственного герба РУз
+RRULE:FREQ=YEARLY
+DESCRIPTION:День принятия Государственного герба Республики Узбекистан. Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-repressions@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:День поминовения жертв репрессий
+RRULE:FREQ=YEARLY
+DESCRIPTION:Памятный день. Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-independence@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20260901
+SUMMARY:День независимости Узбекистана
+RRULE:FREQ=YEARLY
+DESCRIPTION:Главный национальный праздник. Официальный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-teachers@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:День учителей и наставников
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный праздничный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-language@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261021
+SUMMARY:День узбекского языка
+RRULE:FREQ=YEARLY
+DESCRIPTION:Праздник узбекского языка (день принятия Закона о государственном языке). Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-police@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261025
+SUMMARY:День сотрудников органов внутренних дел
+RRULE:FREQ=YEARLY
+DESCRIPTION:Профессиональный праздник (День МВД). Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-flag@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261118
+SUMMARY:День Государственного флага РУз
+RRULE:FREQ=YEARLY
+DESCRIPTION:День принятия Государственного флага Республики Узбекистан. Рабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-constitution@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:День Конституции
+RRULE:FREQ=YEARLY
+DESCRIPTION:Официальный праздничный нерабочий день.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uz-full-anthem@custom.cal
+DTSTAMP:20260619T120000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:День Государственного гимна РУз
+RRULE:FREQ=YEARLY
+DESCRIPTION:День принятия Государственного гимна Республики Узбекистан. Рабочий день.
+END:VEVENT
+
+END:VCALENDAR
